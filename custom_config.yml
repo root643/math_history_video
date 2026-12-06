@@ -1,0 +1,30 @@
+# Custom configuration for 3b1b/manim (manimgl) in historia__video
+directories:
+  base: ""
+  subdirs:
+    output: "videos"
+    raster_images: "raster_images"
+    vector_images: "vector_images"
+    three_d_models: "three_d_models"
+    sounds: "sounds"
+    data: "data"
+    downloads: "downloads"
+    latex_cache: "latex_cache"
+
+camera:
+  resolution: (1920, 1080)
+  background_color: "#1a1a2e"
+  fps: 30
+  background_opacity: 1.0
+
+file_writer:
+  ffmpeg_bin: "ffmpeg"
+  video_codec: "libx264"
+  pixel_format: "yuv420p"
+
+tex:
+  template: "default"
+
+text:
+  font: "Lato"
+  alignment: "LEFT"

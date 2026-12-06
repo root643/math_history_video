@@ -1,0 +1,114 @@
+================================================================================
+TEMA 11. BERKELEY CONTRA LOS INFINITESIMALES
+Ficha para el grupo · Historia de las Matemáticas, 4.º del grado
+Curso 2026–2027
+================================================================================
+
+--------------------------------------------------------------------------------
+1. TEXTO COMPLETO EXTRAÍDO (PÁGINA 1)
+--------------------------------------------------------------------------------
+Historia de las Matemáticas · Trabajo en grupo · Curso 2026–2027 | Tema 11 | Página 1
+
+# Tema 11. Berkeley contra los infinitesimales
+Ficha para el grupo · Historia de las Matemáticas, 4.º del grado
+
+Qué hay que entregar. Un vídeo de 10 a 15 minutos, que es lo único que se evalúa. Recorre cuatro partes:
+(1) contexto: quién, cuándo y qué problema intentaba resolver;
+(2) lectura comentada del fragmento de la fuente primaria, mostrándolo en pantalla;
+(3) reconstrucción matemática, en los términos del autor y en notación moderna, señalando qué se pierde o se gana al traducir;
+(4) qué vino después.
+Todos los miembros del grupo intervienen y se reparten la parte matemática. El vídeo termina con la bibliografía en pantalla, con la fuente primaria citada por libro, proposición o página.
+
+Fuente primaria
+G. Berkeley, The Analyst; or, a Discourse Addressed to an Infidel Mathematician (1734).
+I. Newton, introducción a De quadratura curvarum (1704), el pasaje que Berkeley critica.
+Las respuestas de J. Jurin, Geometry No Friend to Infidelity (1734), y de B. Robins, A Discourse Concerning the Nature and Certainty of Sir Isaac Newton's Methods of Fluxions (1735).
+
+Material de partida
+Las secciones de The Analyst sobre la fluxión de x^n, el pasaje de Newton y los fragmentos de Jurin y de Robins sobre las razones últimas.
+
+Tarea
+Reconstruir el cálculo de Newton de la fluxión de x^n e identificar el paso exacto que Berkeley ataca: dividir por el incremento y después anularlo. Analizar las respuestas de Jurin y de Robins: qué entiende cada uno por razón última, si la variable alcanza o no su límite, y si responden de verdad a la objeción. Reescribir la prueba con la definición ε-δ y discutir si el análisis no estándar rehabilita el argumento original.
+
+Preguntas guía
+¿Era la crítica matemática, teológica o ambas?
+¿Cómo respondieron Jurin, Robins y Maclaurin?
+¿Por qué la respuesta que hoy aceptamos tardó casi un siglo?
+
+Dónde encontrar las fuentes
+• The Analyst, edición de D. R. Wilkins (Trinity College Dublin):
+  https://www.maths.tcd.ie/pub/HistMath/People/Berkeley/Analyst/
+• Textos de la controversia (Jurin, Robins, Walton) y pasajes de Newton:
+  https://www.maths.tcd.ie/pub/HistMath/People/Berkeley/ACIndex.html
+
+Bibliografía secundaria
+J. V. Grabiner, «Who gave you the epsilon? Cauchy and the origins of rigorous calculus», American Mathematical Monthly 90 (1983).
+
+--------------------------------------------------------------------------------
+2. TEXTO COMPLETO EXTRAÍDO (PÁGINA 2): CÓMO SE EVALÚA EL VÍDEO
+--------------------------------------------------------------------------------
+Historia de las Matemáticas · Trabajo en grupo · Curso 2026–2027 | Tema 11 | Página 2
+
+# Cómo se evalúa el vídeo
+
+1. Reconstrucción matemática (Peso: 30 %)
+   - Excelente (4): Argumento completo y correcto en términos del autor y en notación moderna; señala los pasos que el autor no justifica.
+   - Notable (3): Argumento correcto y completo, pero solo en notación moderna o sin discutir sus lagunas.
+   - Suficiente (2): Reproduce los pasos con errores menores o huecos sin señalar.
+   - Insuficiente (1): Errores graves, o da el resultado sin demostrarlo.
+
+2. Uso de la fuente primaria (Peso: 20 %)
+   - Excelente (4): El fragmento aparece en pantalla y se comenta; cita por proposición o página; distingue lo que dice el autor de lo que le atribuimos.
+   - Notable (3): Comenta la fuente con citas precisas, pero sin esa distinción.
+   - Suficiente (2): Cita la fuente de forma general, sin leerla de verdad.
+   - Insuficiente (1): La fuente no aparece o se cita de segunda mano.
+
+3. Contexto histórico (Peso: 15 %)
+   - Excelente (4): Explica qué problema se quería resolver, quién intervino y con qué herramientas, sin anacronismos.
+   - Notable (3): Contexto correcto, algo enciclopédico.
+   - Suficiente (2): Datos biográficos sin conexión con la matemática.
+   - Insuficiente (1): Errores de fechas o atribuciones, o anacronismos graves.
+
+4. Qué vino después (Peso: 10 %)
+   - Excelente (4): Conecta con desarrollos posteriores concretos y explica qué cambió.
+   - Notable (3): Menciona desarrollos posteriores relevantes.
+   - Suficiente (2): Menciones vagas.
+   - Insuficiente (1): Ausente.
+
+5. Comunicación en vídeo (Peso: 15 %)
+   - Excelente (4): Guion claro y buen ritmo; el apoyo visual explica (figuras, construcciones, pizarra); todos intervienen.
+   - Notable (3): Claro, con algún tramo lento o visuales decorativos.
+   - Suficiente (2): Desordenado, texto leído en pantalla o un solo miembro lleva el peso.
+   - Insuficiente (1): Ininteligible o diapositivas leídas sin explicación.
+
+6. Bibliografía y rigor formal (Peso: 10 %)
+   - Excelente (4): Bibliografía primaria y secundaria bien citada en pantalla; notación y terminología precisas.
+   - Notable (3): Correcta con fallos menores.
+   - Suficiente (2): Citas incompletas o notación descuidada.
+   - Insuficiente (1): Sin bibliografía o con plagio.
+
+Fórmula y regla de duración:
+Nota sobre 10 = suma de (peso × nivel / 4) × 10.
+Si el vídeo dura menos de 10 o más de 15 minutos, la comunicación en vídeo se califica como máximo con Suficiente (2).
+
+--------------------------------------------------------------------------------
+3. ESTRUCTURA Y ARGUMENTOS HISTÓRICOS / MATEMÁTICOS CLAVE
+--------------------------------------------------------------------------------
+- Formato de entrega: Vídeo de 10 a 15 minutos (único entregable evaluado).
+- Cuatro partes obligatorias:
+  (1) Contexto: quién (Berkeley, Newton, Jurin, Robins, Maclaurin, Walton), cuándo (1704, 1734, 1735) y qué problema intentaba resolver.
+  (2) Lectura comentada del fragmento de la fuente primaria, mostrándolo en pantalla y citándolo por libro, proposición o página, distinguiendo lo que dice el autor de lo que le atribuimos.
+  (3) Reconstrucción matemática:
+      - Cálculo de Newton de la fluxión de x^n (introducción a De quadratura curvarum, 1704).
+      - Objeción exacta de Berkeley (The Analyst, 1734): dividir por el incremento (o / Δx) suponiéndolo distinto de cero y después anularlo ("ghosts of departed quantities").
+      - Respuestas de Jurin (1734) y Robins (1735): qué entiende cada uno por razón última, si la variable alcanza o no su límite, y si responden realmente a la objeción. También se menciona a Maclaurin (y Walton en los enlaces).
+      - Traducción a notación moderna (definición ε-δ) señalando qué se pierde o se gana al traducir y qué pasos no justifica el autor.
+      - Discusión sobre si el análisis no estándar rehabilita el argumento original.
+  (4) Qué vino después: por qué la respuesta rigurosa moderna (Cauchy, ε-δ) tardó casi un siglo (referencia a Grabiner, 1983).
+- Preguntas guía:
+  - ¿Era la crítica matemática, teológica o ambas?
+  - ¿Cómo respondieron Jurin, Robins y Maclaurin?
+  - ¿Por qué la respuesta que hoy aceptamos tardó casi un siglo?
+- Notas sobre fuentes/tipografía:
+  - No se mencionan fuentes tipográficas (fonts) en el PDF.
+  - Todas las fuentes bibliográficas y enlaces web mencionados están recogidos en la sección 1.

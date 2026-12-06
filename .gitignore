@@ -1,0 +1,21 @@
+# Entorno virtual y dependencias locales
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Repositorio clonado de 3b1b/manim (instalar con pip/requirements.txt)
+manim/
+
+# Cachés y archivos temporales
+latex_cache/
+scratch/
+*.log
+*.aux
+*.dvi
+*.svg
+
+# Renders intermedios (mantener solo el vídeo final)
+videos/*
+!videos/Berkeley_Infinitesimales_Final.mp4
