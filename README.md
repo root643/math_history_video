@@ -11,7 +11,8 @@ Proyecto colaborativo de **Héctor**, **David** y **Álvaro** sobre el Tema 11 (
 - `custom_config.yml`: Configuración de `manimgl` (fuentes, resolución, carpeta de salida).
 - `fuentes/`: Fuentes históricas primarias descargadas (Berkeley *The Analyst* 1734, Newton *De quadratura curvarum* 1704 y *Principia*, Jurin 1734, Robins 1735, Walton 1735).
 - `fonts/`: Fuentes tipográficas usadas en el vídeo (`Lato` y `CMU Serif / Sans Serif`).
-- `videos/Berkeley_Infinitesimales_Final.mp4`: Vídeo final renderizado (12:30, 720p 30fps).
+- `raster_images/`: Retratos y portadas históricas de dominio público usados en las escenas.
+- `videos/Berkeley_Infinitesimales_Final.mp4`: Vídeo final renderizado (12:30, 1080p 30fps).
 
 ## Cómo configurar el entorno para editar y renderizar
 
@@ -31,7 +32,7 @@ pip install -r requirements.txt
 
 ### Renderizar escenas individuales o el vídeo completo
 ```powershell
-# Previsualizar o renderizar una escena (720p)
+# Previsualizar o renderizar una escena (720p rápido; usa -h para 1080p)
 .\.venv\Scripts\manimgl.exe video_berkeley.py Scene01_Contexto -w -m
 
 # Renderizar todas las escenas y concatenarlas con ffmpeg:
